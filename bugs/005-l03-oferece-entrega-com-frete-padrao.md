@@ -55,4 +55,4 @@ O pedido de entrega na L03 ainda pode ser recusado por outro bug (preço de outr
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que exige `entrega` falso na L03 e nenhuma opção de frete. Deve ficar vermelho na v2.
+Sim. Em `regressao/tests/entrega.spec.js`, `[bug-005] L03 não oferece entrega`, e em `regressao/tests/ui.spec.js`, `[bug-005] na L03 a tela não oferece receber no endereço`. Na v2 a falha é esperada.

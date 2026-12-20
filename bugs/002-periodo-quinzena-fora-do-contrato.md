@@ -52,4 +52,4 @@ Como o site confirma o pedido mesmo assim (bug 001), o cliente acredita que o pe
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que cria um pedido quinzenal e confere, na caixa do ERP, `periodo === "QUINZENAL"` e `status === "recebida"`. Deve passar na v1 e ficar vermelho na v2.
+Sim. Em `regressao/tests/api.spec.js`, o teste `[bug-002] pedido quinzenal chega ao ERP como QUINZENAL e recebida`. Passa na v1. Na v2 a falha é esperada.

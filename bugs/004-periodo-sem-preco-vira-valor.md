@@ -77,4 +77,4 @@ foreach ($l in "L01","L02","L03") {
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que, para cada período `null` na v1, exige que a v2 também não o ofereça. Deve passar na v1 e ficar vermelho na v2.
+Sim. Em `regressao/tests/api.spec.js`, o teste `[bug-004] período sem preço na L01 não é oferecido`. Passa na v1. Na v2 a falha é esperada. A suíte cobre a L01; as outras lojas ficaram na medição manual do bug.

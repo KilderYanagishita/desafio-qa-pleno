@@ -59,4 +59,4 @@ O ERP aceitou um pedido assim no teste anterior (Locação Protegida R$ 39,46 e 
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API do resumo com entrega e Locação Protegida, exigindo LP igual a percentual × subtotal dos equipamentos. Deve ficar vermelho na v2, salvo se o PO definir que o frete entra na base.
+Sim. Em `regressao/tests/entrega.spec.js`, o teste `[bug-006] Locação Protegida da entrega não inclui o frete`. Na v2 a falha é esperada, salvo se o PO definir que o frete entra na base.

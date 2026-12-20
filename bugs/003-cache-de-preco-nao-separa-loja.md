@@ -77,4 +77,4 @@ Saída final obtida: `Divergentes: 55 de 85 precos existentes`.
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que consulta uma loja, depois outra, e exige o preço da v1 em cada uma. Deve passar na v1 e ficar vermelho na v2.
+Sim. Em `regressao/tests/api.spec.js`, o teste `[bug-003] preço da L01 continua o da L01 depois de consultar a L03`. Passa na v1. Na v2 a falha é esperada.

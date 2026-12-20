@@ -51,4 +51,4 @@ Saída dos dois `GET /api/checkout/datas` acima, com `"hoje": "2026-11-18"`.
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que, com `HOJE=2026-11-18`, exige as quatro datas do README e a ausência de `2026-11-20`. Deve passar na v1 e ficar vermelho na v2.
+Sim. Em `regressao/tests/api.spec.js`, o teste `[bug-007] 20/11/2026 não entra nas datas e a janela termina em 25/11`. Passa na v1. Na v2 a falha é esperada.

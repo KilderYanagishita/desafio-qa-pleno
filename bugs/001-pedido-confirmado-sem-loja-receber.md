@@ -43,4 +43,4 @@ Qualquer pedido que o ERP recuse aparece como enviado ao cliente. Nos testes, to
 
 ## Coberto pela suíte de regressão?
 
-Ainda não. Previsto: teste de API que cria um pedido recusado pelo ERP e exige `falha_integracao` no site. Deve passar na v1 e ficar vermelho na v2.
+Sim. Em `regressao/tests/api.spec.js`, o teste `[bug-001] se o ERP recusa, o site não marca o pedido como enviado`, e em `regressao/tests/ui.spec.js`, `[bug-001] a tela não diz que enviou um pedido quinzenal que o ERP recusou`. Passam na v1. Na v2 a falha é esperada.
