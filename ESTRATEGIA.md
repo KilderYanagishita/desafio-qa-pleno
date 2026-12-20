@@ -78,4 +78,4 @@ A chave do ERP usada nas consultas foi a do README, `chave-local-desafio`.
 - Não varri a tabela inteira de feriados.
 - Não fechei pedido com os 7 períodos que a v2 inventou.
 - O bug 006 depende de uma leitura da SPEC. Se o PO disser que o frete entra na base da Locação Protegida, esse item deixa de ser bug e vira comportamento aceito. Os outros seis bugs não dependem dessa resposta.
-- A suíte de regressão ainda não cobre estes bugs. Até ela existir, a evidência é manual: comandos, respostas da API e a caixa do ERP.
+- A suíte em `regressao/` cobre os sete bugs. Na v2, esses testes falham de propósito. O clique real em "Salvar endereço" não está coberto: o teste de sucesso da entrega impede o botão de enviar o formulário, para conseguir escolher o frete.
