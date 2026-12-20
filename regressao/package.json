@@ -1,0 +1,12 @@
+{
+  "name": "regressao-locacao-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suíte de regressão v1 x v2 da Locação Online",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.48.2"
+  }
+}
